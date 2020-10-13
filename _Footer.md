@@ -1,1 +1,12 @@
-![qrcode_for_wechat_official_account](https://wx3.sinaimg.cn/mw1024/bdb7558bly1gjo23b3jrmj207607674r.jpg)
+# Authors
+- Jiaying Wang (jiaying@sjzu.edu.cn)
+- Jing Shan (shanjing@sjzu.edu.cn)
+- Kaiwei Li
+- Xiuzi Zhang
+- YuQiang Feng
+- XianFeng Du
+- Zifan Guo
+- JingLin Wu
+- Mingyang Shao
+- Yaxin Li
+- Xueqing Xin
